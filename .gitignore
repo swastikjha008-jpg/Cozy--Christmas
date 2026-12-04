@@ -1,0 +1,7 @@
+node_modules/
+dist/
+wallpaper/
+.vite/
+.DS_Store
+Thumbs.db
+*.local

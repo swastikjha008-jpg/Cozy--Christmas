@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101c2c">
+    <meta name="description" content="Santa and his reindeer cross a snowy pixel-art village under a winter night sky.">
+    <link rel="preload" href="./assets/reference-scene.webp" as="image">
+    <title>Silent Eve · Santa Flight Edition</title>
+  </head>
+  <body>
+    <main class="scene" aria-label="Silent Eve, a snowy pixel-art Christmas village with Santa and his reindeer passing overhead">
+      <img class="artwork" src="./assets/reference-scene.webp" alt="">
+      <img class="sprites" src="./assets/santa-sprites.png" alt="" hidden>
+      <img class="occlusion" src="./assets/tree-occlusion.png" alt="" hidden>
+      <canvas class="scene-art" aria-hidden="true" hidden></canvas>
+      <canvas class="effects" aria-hidden="true"></canvas>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
